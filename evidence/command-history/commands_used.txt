@@ -1,0 +1,45 @@
+    1  mkdir missions
+    2  cd ~
+    3  pwd
+    4  mkdir missions
+    5  cd missions
+    6  mkdir intel ops
+    7  ls
+    8  cd ops
+    9  mkdir backup
+   10  ls
+   11  cd /home/agent007/missions/intel
+   12  touch targets.txt routes.txt keys.txt
+   13  ls
+   14  ls > listing1.txt
+   15  ls -a > listing2.txt
+   16  ls -la > listing3.txt
+   17  ls
+   18  tree ~
+   19  which backups
+   20  which backup
+   21  whereis backup
+   22  find backup
+   23  find ~  backup
+   24  cp routes.txt /home/agent007/missions/ops/backup
+   25  rm keys.txt
+   26  ls
+   27  ls -la
+   28  chmod targets.txt u+rw g-w o-rw
+   29  chmod 640 targets.txt
+   30  ls -l targets.txt
+   31  cd /home/agent007/missions/ops/backup
+   32  ls
+   33  rm routes.txt
+   34  cd /home/agent007/missions/intel
+   35  cp routes.txt /home/agent007/missions/ops/backup
+   36  ls
+   37  cd /home/agent007/missions/ops/backup
+   38  ls
+   39  su
+   40  history
+   41  history > commands_used
+   42  sudo history > commands_used
+   43  sudo history > commands_used.txt
+   44  cd ~
+   45  sudo history > commands_used.txt

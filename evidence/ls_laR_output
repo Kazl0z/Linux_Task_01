@@ -1,0 +1,28 @@
+/home/agent007/missions/:
+total 16
+drwxrwxr-x 4 agent007 agent007 4096 Nov 28 06:17 .
+drwx------ 6 agent007 agent007 4096 Nov 28 07:28 ..
+drwxrwxr-x 2 agent007 agent007 4096 Nov 28 07:21 intel
+drwxrwxr-x 3 agent007 agent007 4096 Nov 28 06:17 ops
+
+/home/agent007/missions/intel:
+total 20
+drwxrwxr-x 2 agent007 agent007 4096 Nov 28 07:21 .
+drwxrwxr-x 4 agent007 agent007 4096 Nov 28 06:17 ..
+-rw-rw-r-- 1 agent007 agent007   45 Nov 28 06:33 listing1.txt
+-rw-rw-r-- 1 agent007 agent007   63 Nov 28 06:33 listing2.txt
+-rw-rw-r-- 1 agent007 agent007  477 Nov 28 06:34 listing3.txt
+-rw-rw-r-- 1 agent007 agent007    0 Nov 28 06:22 routes.txt
+-rw-r----- 1 root     agent007    0 Nov 28 06:22 targets.txt
+
+/home/agent007/missions/ops:
+total 12
+drwxrwxr-x 3 agent007 agent007 4096 Nov 28 06:17 .
+drwxrwxr-x 4 agent007 agent007 4096 Nov 28 06:17 ..
+drwxrwxr-x 2 agent007 agent007 4096 Nov 28 06:58 backup
+
+/home/agent007/missions/ops/backup:
+total 8
+drwxrwxr-x 2 agent007 agent007 4096 Nov 28 06:58 .
+drwxrwxr-x 3 agent007 agent007 4096 Nov 28 06:17 ..
+-rw-rw-r-- 1 agent007 agent007    0 Nov 28 06:58 routes.txt

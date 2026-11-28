@@ -1,0 +1,33 @@
+name: Validate lab project
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  shell-and-layout:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Validate required project files
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f README.md
+          test -f docs/runbook.md
+          test -f docs/task-checklist.md
+          test -f scripts/agent007-file-operations.sh
+          test -f scripts/admin-change-owner.sh
+          test -f evidence/explanation.txt
+
+      - name: Check shell script syntax
+        shell: bash
+        run: |
+          bash -n scripts/agent007-file-operations.sh
+          bash -n scripts/admin-change-owner.sh

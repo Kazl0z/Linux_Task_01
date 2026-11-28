@@ -1,0 +1,17 @@
+/home/agent007
+├── commands_used.txt
+├── ls_laR_output
+├── missions
+│   ├── intel
+│   │   ├── listing1.txt
+│   │   ├── listing2.txt
+│   │   ├── listing3.txt
+│   │   ├── routes.txt
+│   │   └── targets.txt
+│   └── ops
+│       └── backup
+│           └── routes.txt
+├── text_explanation.txt
+└── tree-out
+
+5 directories, 10 files

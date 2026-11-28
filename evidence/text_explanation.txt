@@ -1,0 +1,5 @@
+`chmod` is a Linux command used to change the permissions of files and directories.
+`ls -l` lists files and directories in long format, showing details such as permissions, ownership, size, and modification time.
+`useradd` is used to create a new user account on a Linux system.
+These commands help manage user accounts, control access to files, and inspect file permissions.
+In this task, they are used to configure the `agent007` account and secure the workspace.

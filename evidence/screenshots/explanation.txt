@@ -1,0 +1,1 @@
+Complete this file after the lab in 4–5 lines, explaining what chmod, ls -l, and useradd do. Replace this instruction with your own explanation.

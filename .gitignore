@@ -1,0 +1,6 @@
+# Local machine outputs and secrets
+*.swp
+*.swo
+.env
+*.log
+# Keep evidence placeholders/docs, but avoid accidentally tracking password files.
